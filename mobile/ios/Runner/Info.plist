@@ -1,0 +1,6 @@
+<key>NSCameraUsageDescription</key>
+<string>This app needs camera access to scan barcodes</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>This app needs microphone access for voice commands</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>This app needs photo library access to upload receipts</string>
